@@ -8,21 +8,12 @@ See the documentation [API implementation using SaaS Platform](https://docs.saas
 - docker
 - maven (latest)
 
-## Setup SDK
-```sh
-# Run in any directory
-git clone git@github.com:saasus-platform/saasus-sdk-java.git
-cd saasus-sdk-java
-mvn clean package
-mvn install:install-file -Dfile=target/saasus-sdk-java-1.0.0.jar -DgroupId=io.saasus -DartifactId=saasus-java -Dversion=0.0.1 -Dpackaging=jar
-```
-
 ## Run Java API
 ```sh
 # Run in any directory
 git clone git@github.com:saasus-platform/implementation-sample-api-java
 cd implementation-sample-api-java
-mvn clean package
+mvn -U clean package
 
 cp .env.example .env
 vi .env
